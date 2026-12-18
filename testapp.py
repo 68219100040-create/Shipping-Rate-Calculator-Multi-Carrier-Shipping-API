@@ -1,4 +1,4 @@
-#สามารถเปลี่ยนชื่อไฟล์ได้ ตรงคำว่า testapp แต่ละต้องตรงกับด้านล่าง
+%%writefile testapp.py
 import testapp as st
 
 #ตั้งค่าเว็บไซต์
